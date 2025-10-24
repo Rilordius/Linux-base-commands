@@ -31,3 +31,82 @@ DHCP - Dynamic Host Configuration Protocol.
 <img src="../src/D01 Part 3.7.1.png" alt="ncdu2" width="500"/>
 3.7.2 Ping ya.ru
 <img src="../src/D01 Part 3.7.2.png" alt="ncdu2" width="500"/>
+
+4. OS update
+<img src="../src/D01 Part4.png" alt="ncdu2" width="500"/>
+
+5. Sudo - позволяет выполнять команды с правами суперпользователя, заправшивая пароль.
+<img src="../src/D01 Part5.png" alt="ncdu2" width="500"/>
+
+6. Time service
+<img src="../src/D01 Part6.png" alt="ncdu2" width="500"/>
+<img src="../src/D01 Part6.1.png" alt="ncdu2" width="500"/>
+
+7. VIM:
+<img src="../src/D01 Part 7.1.png" alt="ncdu2" width="500"/>
+Для выхода с сохранением прописал команду :wq
+
+Nano:
+<img src="../src/D01 Part 7.2.png" alt="ncdu2" width="500"/>
+Для выхода с сохранием: ctrl+x -> Yes -> Enter
+
+JOE:
+<img src="../src/D01 Part 7.3.png" alt="ncdu2" width="500"/>
+Для выхода с сохранением: ctrl+k -> x
+
+VIM.1
+<img src="../src/D01 Part 7.4.png" alt="ncdu2" width="500"/>
+Для выхода без сохранения: ESC (выход из режима редактирования) -> :q!
+
+Nano.1:
+<img src="../src/D01 Part 7.5.png" alt="ncdu2" width="500"/>
+Для выхода без схоранения: ctrl+x -> No -> Enter
+
+JOE.1: 
+<img src="../src/D01 Part 7.6.png" alt="ncdu2" width="500"/>
+Для выхода без схоранения: ctrl+c -> y
+
+VIM.2 
+Поиск слова (команда /<искомое_слово>):
+<img src="../src/D01 Part 7.7.png" alt="ncdu2" width="500"/>
+Замена слова:
+<img src="../src/D01 Part 7.8.png" alt="ncdu2" width="500"/>
+
+Nano.2
+Поиск слова (команда ctrl + W, следующее совпадение alt + W)
+<img src="../src/D01 Part 7.9.png" alt="ncdu2" width="500"/>
+Замена слова:
+<img src="../src/D01 Part 7.10.png" alt="ncdu2" width="500"/>
+<img src="../src/D01 Part 7.11.png" alt="ncdu2" width="500"/>
+
+JOE.2
+Поиск слова (Команда ctrl+K, F)
+<img src="../src/D01 Part 7.122.png" alt="ncdu2" width="500"/>
+Замена слова (заменяемое слово -> новое слово -> y)
+<img src="../src/D01 Part 7.13.png" alt="ncdu2" width="500"/>
+
+8. SSHd download
+<img src="../src/D01 Part 8.png" alt="ncdu2" width="500"/>
+Автостарт:
+<img src="../src/D01 Part 8.1.png" alt="ncdu2" width="500"/>
+Перенастройка службы SSHdна порт 2022:
+<img src="../src/D01 Part 8.2.png" alt="ncdu2" width="500"/>
+<img src="../src/D01 Part 8.3.png" alt="ncdu2" width="500"/>
+
+ps command:
+<img src="../src/D01 Part 8.4.png" alt="ncdu2" width="500"/>
+Команда ps - показывает состояние процессов
+Флаг -f -  выводит максимум доступных данных
+Флаг -L - показывает количество потоков в колонках LWP и NLWP
+Флаг -C - выбирает процессы по имени команды
+
+netstat -ten:
+<img src="../src/D01 Part 8.5.png" alt="ncdu2" width="500"/>
+-tan - выводит все активные подключения TCP + показывает сетевые адреса как числа.
+Proto - протокол? используемый сокетом.
+Recv-Q - счетчик байт, не скопированных программой поьзователя из этого сокета.
+Send-Q - счетчик байт, не подтвержденных удаленным узлом.
+Local Address - локальный адрес и номер порта сокета.
+Foreign Address - удаленный адрес и номер порта сокета.
+State - состояние (в нашем случае ожидаем вхядощих соединений)
+0.0.0.0 - немаршрутизирумеый адрес IPv4, который можно использовать в разных целях (в основном адрес по умолчанию)
