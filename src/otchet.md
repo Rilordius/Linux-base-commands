@@ -217,3 +217,12 @@ TIME
 <img src="./Screenshots/D01 Part9.8.png" alt="ncdu2" width="500"/>
 
 <img src="./Screenshots/D01 Part9.9.png" alt="ncdu2" width="500"/>
+
+10. Использование утилиты fdisk
+
+<img src="./Screenshots/D01 Part10.png" alt="ncdu2" width="500"/>
+
+Название жесткого диска - /dev/sda
+Его размер - 25 GiB (26843545600 bytes)
+Количество секторов - 52428800
+Раздела подкачки нет - поэтому swap нет.
