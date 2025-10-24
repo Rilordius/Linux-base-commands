@@ -91,13 +91,13 @@ Nano.1:
 
 <img src="./Screenshots/D01 Part 7.5.png" alt="ncdu2" width="500"/>
 
-Для выхода без схоранения: ctrl+x -> No -> Enter
+Для выхода без сохранения: ctrl+x -> No -> Enter
 
 JOE.1: 
 
 <img src="./Screenshots/D01 Part 7.6.png" alt="ncdu2" width="500"/>
 
-Для выхода без схоранения: ctrl+c -> y
+Для выхода без сохранения: ctrl+c -> y
 
 VIM.2 
 Поиск слова (команда /<искомое_слово>):
@@ -164,3 +164,56 @@ Local Address - локальный адрес и номер порта соке�
 Foreign Address - удаленный адрес и номер порта сокета.
 State - состояние (в нашем случае ожидаем вхядощих соединений)
 0.0.0.0 - немаршрутизирумеый адрес IPv4, который можно использовать в разных целях (в основном адрес по умолчанию)
+
+9. Установи и запусти утилиты top и htop.
+
+Для установки команда: sudo apt install top
+
+<img src="./Screenshots/D01 Part9.png" alt="ncdu2" width="500"/>
+
+По выводу команды top определи и напиши в отчёте:
+
+- uptime - 1:22,
+- количество авторизованных пользователей - 1 user,
+- среднюю загрузку системы - 0,00, 0,00, 0,00,
+- общее количество процессов - 94 total,
+- загрузку cpu - 0,0 us,
+- загрузку памяти - 1971.6 total,
+- pid процесса занимающего больше всего памяти - 1,
+- pid процесса, занимающего больше всего процессорного времени - %CPU, все по 0.
+
+В отчёт вставь скрин с выводом команды htop:
+
+<img src="./Screenshots/D01 Part9.1.png" alt="ncdu2" width="500"/>
+
+отсортированному по PID, PERCENT_CPU, PERCENT_MEM, TIME (для сортировки F6 и выбираем параметр);
+
+PID
+
+<img src="./Screenshots/D01 Part9.2.png" alt="ncdu2" width="500"/>
+
+PERCENT_CPU
+
+<img src="./Screenshots/D01 Part9.3.png" alt="ncdu2" width="500"/>
+
+PERCENT_MEM
+
+<img src="./Screenshots/D01 Part9.4.png" alt="ncdu2" width="500"/>
+
+TIME
+
+<img src="./Screenshots/D01 Part9.5.png" alt="ncdu2" width="500"/>
+
+отфильтрованному для процесса sshd;
+
+<img src="./Screenshots/D01 Part9.6.png" alt="ncdu2" width="500"/>
+
+с процессом syslog, найденным, используя поиск;
+
+<img src="./Screenshots/D01 Part9.7.png" alt="ncdu2" width="500"/>
+
+с добавленным выводом hostname, clock и uptime.
+
+<img src="./Screenshots/D01 Part9.8.png" alt="ncdu2" width="500"/>
+
+<img src="./Screenshots/D01 Part9.9.png" alt="ncdu2" width="500"/>
