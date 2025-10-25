@@ -308,12 +308,22 @@ TIME
 
 <img src="./Screenshots/Part14.4.png" alt="ncdu2" width="500"/>
 
+15. Используя планировщик заданий, запусти команду uptime через каждые 2 минуты.
 
+<img src="./Screenshots/cron15.png" alt="ncdu2" width="500"/>
 
+<img src="./Screenshots/cron15.1.png" alt="ncdu2" width="500"/>
 
+Дописал в файл */2 * * * *
 
+Найди в системных журналах строчки (минимум две в заданном временном диапазоне) о выполнении.
 
+<img src="./Screenshots/cron15.2.png" alt="ncdu2" width="500"/>
 
+Выведи на экран список текущих заданий для CRON.
 
+<img src="./Screenshots/cron15.3.png" alt="ncdu2" width="500"/>
 
+Удали все задания из планировщика заданий.
 
+<img src="./Screenshots/cron15.4.png" alt="ncdu2" width="500"/>
