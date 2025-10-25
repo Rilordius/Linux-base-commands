@@ -241,7 +241,6 @@ TIME
 размер занятого пространства - 116340 кб, 
 
 размер свободного пространства - 1754972 кб,
-
 процент использования - 7%.
 
 Определи и напиши в отчёт единицу измерения в выводе - килобайт.
@@ -273,6 +272,43 @@ TIME
 Выведи размер всего содержимого в /var/log (не общее, а каждого вложенного элемента, используя *).
 
 <img src="./Screenshots/Part12.2.png" alt="ncdu2" width="500"/>
+
+13. Установи утилиту ncdu.
+
+<img src="./Screenshots/Part13.png" alt="ncdu2" width="500"/>
+
+Выведи размер папок /home, /var, /var/log.
+
+<img src="./Screenshots/Part13.1.png" alt="ncdu2" width="500"/>
+
+<img src="./Screenshots/Part13.2.png" alt="ncdu2" width="500"/>
+
+<img src="./Screenshots/Part13.3.png" alt="ncdu2" width="500"/>
+
+14. Открой для просмотра:
+
+/var/log/dmesg
+
+<img src="./Screenshots/Part14.png" alt="ncdu2" width="500"/>
+
+/var/log/syslog
+
+<img src="./Screenshots/Part14.1.png" alt="ncdu2" width="500"/>
+
+/var/log/auth.log
+
+<img src="./Screenshots/Part14.2.png" alt="ncdu2" width="500"/>
+
+Напиши в отчёте время последней успешной авторизации, имя пользователя и метод входа в систему - 25 Oct, 10:46:25, LOGIN.
+
+<img src="./Screenshots/Part14.3.png" alt="ncdu2" width="500"/>
+
+Перезапусти службу SSHd.
+Вставь в отчёт скрин с сообщением о рестарте службы (искать в логах).
+
+<img src="./Screenshots/Part14.4.png" alt="ncdu2" width="500"/>
+
+
 
 
 
